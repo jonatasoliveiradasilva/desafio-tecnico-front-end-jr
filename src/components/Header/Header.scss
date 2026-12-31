@@ -1,0 +1,33 @@
+.cabecalho {
+
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 0;
+
+    &__logo {
+
+        color: #0F172A;
+        font-size: 24px;
+        font-weight: 600;
+        text-decoration: none;
+
+        span {
+            color: #2563EB;
+        }
+    }
+
+    &__descricao {
+        color: #64748B;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    
+    .cabecalho {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+}
