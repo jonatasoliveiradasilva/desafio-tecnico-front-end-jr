@@ -1,0 +1,75 @@
+.formulario-pagamento {
+    
+    background-color: var(--cor-superficie);
+    border: var(--borda-padrao);
+    border-radius: var(--raio-padrao);
+    margin: 12px 0;
+    padding: 24px;
+
+    &__titulo {
+        font-size: 20px;
+        margin: 0 0 10px 0;
+    }
+
+    &__descricao {
+        color: var(--cor-texto-secundario);
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 0 0 10px 0;
+    }
+
+    &__opcoes {
+        border: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    &__legenda {
+        color: var(--cor-texto-label);
+        font-size: 15px;
+        font-weight: 600;
+        margin: 0 0 10px 0;
+    }
+
+    &__opcao {
+
+        align-items: center;
+        color: var(--cor-texto-label);
+        cursor: pointer;
+        display: flex;
+        font-size: 15px;
+        gap: 5px;
+
+        input {
+            accent-color: var(--cor-primaria);
+            cursor: pointer;
+            height: 17px;
+            width: 17px;
+        }
+    }
+
+    &__botao {
+        
+        background-color: var(--cor-primaria);
+        border: none;
+        border-radius: var(--raio-padrao);
+        color: var(--cor-superficie);
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 600;
+        height: 40px;
+        margin: 20px 0 0 0;
+        transition: background-color var(--transicao-padrao);
+        width: 100%;
+
+        &:hover {
+            background-color: var(--cor-primaria-hover);
+        }
+
+        &:focus-visible {
+            outline: 3px solid rgba(37, 99, 235, 0.3);
+            outline-offset: 2px;
+        }
+    }
+}
